@@ -1,0 +1,7 @@
+streamlit
+pillow
+pillow-avif-plugin
+scikit-image
+codecarbon
+numpy
+pandas
